@@ -1,0 +1,2 @@
+former law enforcment officer, pirate, and current revolutionary. He ordered a relativistic comet thrown at the moon not to destroy it, but to lock earths population into their own planet. He died in a retaliatory attack but his orders were simple to uphold the blockade without bothering anyone uninvolved. 
+His own ship was called *Rocks Throw*, a mining hauler converted into a light, forward firing warship with tremendous manoeuvrability and a small crew.

@@ -1,0 +1,4 @@
+- both perspectives of the conflict
+- lunar outpost is quite literally built from sweat and blood
+- a spaceborn people fighting for freedom and equality
+- holding on to the past vs the inevitable
