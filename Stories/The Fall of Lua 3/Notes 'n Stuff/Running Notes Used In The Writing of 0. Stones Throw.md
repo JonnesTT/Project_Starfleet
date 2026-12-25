@@ -37,3 +37,12 @@ minor points to Symbol
 - Kowalsky named his ship after the *Stones Throw*, Yus ship... call it *Second Stone*, in reference to Yu's speech
 - may note that Kowalsky wrote that speech. Or most of Yus political strategy.
 ... One may note that I am personally inveseted in Kowalsky and Yu. For the record, it's not because of shipping I just had those charas for years now.
+
+
+BaD Structure Ideas
+1. intro to the faction and Captain Watts
+2. harm done by the good guys
+	- How do I do this best?
+	- 
+3. justification
+	4. Apparently not.
